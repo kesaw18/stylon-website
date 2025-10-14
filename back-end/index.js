@@ -14,6 +14,8 @@ app.use(express.json());
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(express.static("public"));
 
+
+// app
 // Routes
 app.use("/api/user", userRouter);
 app.get("/", (req, res) => {
