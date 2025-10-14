@@ -8,12 +8,11 @@ const Bestseller = () => {
     const {products} =useContext(Shopcontext);
     const [Bestseller,setBestseller] = useState([]);
 
-    useEffect(()=>
-    {
-        const Bestproduct= products.filter((item)=>(item.bestseller));
-        console.log("Bestproduct",Bestproduct)
-        setBestseller(Bestproduct.slice(0,5))
-    },[])
+    useEffect(() => {
+      const Bestproduct = products.filter((item) => item.bestseller);
+
+      setBestseller(Bestproduct.slice(0, 5));
+    }, []);
     return (
         <div className='my-10'>
             <div className='text-center text-3xl py-8'>

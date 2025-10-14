@@ -10,12 +10,18 @@ import Login from './pages/Login'
 import Placeorder from './pages/Placeorder'
 import Orders from './pages/Orders'
 import Navbar from './component/Navbar';
+import Footer from './component/Footer';
+import SearchBars from './component/SearchBars'
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 
 const App = () => {
   return (
     <div className='px-4 sm:px-[5vw] md:px-[7vw] lg:px-[9vw]'>
+      <ToastContainer />
       <Navbar />
+      <SearchBars />
       <Routes>
         <Route path='/' Component={Home}/>
         <Route path='/Collection' Component={Collection}/>
@@ -26,13 +32,8 @@ const App = () => {
         <Route path='/Login' Component={Login}/>
         <Route path='/Placeorder' Component={Placeorder}/>
         <Route path='/Orders' Component={Orders}/>
-
-
-        
-
-
-        
       </Routes>
+      <Footer />
     </div>
   );
 };
